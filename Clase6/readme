@@ -1,0 +1,68 @@
+Actividades de Herencia 
+Ejercicio 1: Herencia Simple  
+Consigna: Define una clase base Torta que tenga propiedades generales como 
+nombre y tipo, y un método hacerDescripcion() que devuelva una descripción 
+general de la torta. Luego, crea una clase derivada TortaDeChocolate que 
+extienda de Torta y sobrescriba el método hacerDescripcion() para que devuelva 
+"Soy una torta de chocolate, deliciosa y suave." 
+Ejercicio 2: Herencia Simple con Acceso 
+Consigna: Crea una clase base Maestro con propiedades protegidas nombre y 
+materia, y un método enseñar(). Luego, crea una clase derivada 
+MaestroMatematicas que extienda de Maestro y sobrescriba el método 
+enseñar() para imprimir un mensaje específico de matemáticas. 
+Ejercicio 3: Herencia Múltiple Indirecta (vía Interfaces) 
+Consigna: Crea dos interfaces: Volador con el método volar() y Transportable 
+con el método transportar(). Luego crea una clase Avion que implemente ambas 
+interfaces y sobrescriba los métodos. 
+Ejercicio 4: Herencia de Métodos y Sobrescritura  
+Consigna: Define una clase base Flor con el método describir(), que imprime un 
+mensaje general sobre la flor. Luego, crea dos clases derivadas Rosa y Girasol, 
+cada una sobrescribiendo el método describir() con un mensaje específico. 
+Ejercicio 5: Herencia con Modificadores de Acceso 
+Consigna: Crea una clase base Compania con un atributo privado 
+nombreCompania y un atributo protegido ingresosAnuales. Crea una clase 
+derivada EmpresaTecnologia que use el atributo protegido y agregue un 
+método que calcule el doble de los ingresos anuales. 
+Ejercicio 6: Herencia con Métodos Sobrescritos y super 
+Consigna: Crea una clase base Zoologico con el método abrirPuertas(), que 
+indique que el zoológico está abierto. Crea una clase derivada ZoologicoSafari 
+que sobrescriba el método abrirPuertas() pero llamando al método de la clase 
+base con super. 
+Actividades de abstraccion 
+Ejercicio 1: Abstracción Básica - Ejemplo del Mundo Real 
+Modela un sistema de cafetería. Crea una interfaz Bebida que defina un método 
+preparar(). Implementa esta interfaz en dos clases: Cafe y Te. Usa abstracción 
+para que ambas bebidas oculten su lógica de preparación interna pero 
+expongan un comportamiento común. 
+Ejercicio 2: Clases Abstractas - Sistema de Vehículos 
+Crea una clase abstracta Vehiculo con una propiedad velocidad y un método 
+abstracto mover(). Luego, implementa dos clases concretas: Auto y Bicicleta. Usa 
+los modificadores de acceso para controlar la visibilidad de las propiedades. 
+Ejercicio 3: Interfaces - Sistema de Gestión de Usuarios 
+Crea una interfaz Usuario que tenga las propiedades: 
+• nombre (obligatoria). 
+• edad (opcional). 
+• readonly id (solo lectura). 
+Implementa esta interfaz en una clase UsuarioConcreto. Luego, intenta 
+modificar la propiedad id para mostrar cómo se aplican las restricciones de solo 
+lectura. 
+Ejercicio 4: Comparación - Clases Abstractas vs Interfaces 
+Crea una interfaz PagoOnline con un método procesarPago(). 
+Crea una clase abstracta Pago con un método concreto validarMonto() y un 
+método abstracto completarPago(). 
+Implementa ambas estructuras en una clase concreta PagoConTarjeta. 
+Ejercicio 5: Decidir Entre Clases Abstractas e Interfaces 
+Diseña un sistema de transporte público. Define: 
+• Una interfaz VehiculoElectrico con el método cargarBateria(). 
+• Una clase abstracta Transporte con el método abstracto mover(). 
+Implementa ambas estructuras en una clase concreta AutobusElectrico. 
+Ejercicio 6: Sistema de Gestión de Productos Usando Abstracción y Clases  
+Crea un sistema de inventario que gestione diferentes tipos de productos. 
+Define una clase abstracta Producto con: 
+• Propiedades protegidas: nombre, precio. 
+• Un método abstracto calcularDescuento(). 
+Implementa dos subclases: Ropa y Electronica. 
+• La subclase Ropa aplicará un 10% de descuento. 
+• La subclase Electronica tendrá un 5% de descuento. 
+Añade un método concreto en la clase abstracta para mostrar la información del 
+producto.

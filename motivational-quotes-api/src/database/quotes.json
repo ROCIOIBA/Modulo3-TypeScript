@@ -1,0 +1,20 @@
+{
+    "info": {
+        "name": "Quotes Database",
+        "version": "1.0.0",
+        "total": 2
+    },
+
+    "quotes": [
+        {
+            "id": "1",
+            "text": "The only way to do great work is to love what you do.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": "2",
+            "text": "Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful.",
+            "author": "Albert Schweitzer"
+        }
+    ]
+}

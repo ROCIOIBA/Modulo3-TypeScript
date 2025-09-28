@@ -1,0 +1,41 @@
+Actividades: 
+Ejercicio 1: Operaciones básicas con Arrays 
+1. Declara un array de números con los valores [5, 10, 15, 20, 25]. 
+2. Imprime el tercer elemento del array. 
+3. Añade el número 30 al final del array. 
+4. Elimina el primer número del array. 
+5. Muestra por consola la longitud actual del array. 
+Ejercicio 2: Creación de Objetos y Atributos 
+1. Define un objeto que represente un libro con las siguientes propiedades: 
+título, autor, y año de publicación. 
+2. Crea una instancia de ese objeto y muestra sus propiedades en la consola. 
+Ejercicio 3: Métodos en Objetos 
+1. Modifica el objeto del ejercicio anterior para que incluya un método 
+llamado descripcion() que devuelva una descripción del libro. 
+2. Llama al método y muestra el resultado en la consola. 
+Ejercicio 4: Clases y Objetos 
+1. Define una clase llamada Animal con propiedades nombre y tipo, y un 
+método hacerSonido(). 
+2. Crea una instancia de la clase Animal y llama al método. 
+Ejercicio 5: Interfaz 
+1. Define una interfaz llamada IPersona con propiedades nombre, edad y un 
+método presentarse(). 
+2. Crea una clase llamada Persona que implemente esta interfaz y 
+proporciona la implementación del método presentarse(). 
+Ejercicio 6: Uso de this 
+1. Crea una clase llamada Mariposa con propiedades nombre y color, y un 
+método volar() que use this para referirse a las propiedades de la 
+instancia. 
+2. Crea una instancia de la clase y llama al método. 
+Ejercicio 7: Modificadores de Acceso 
+1. Define una clase Coche con propiedades marca, modelo (públicas) y 
+precio (privada). 
+2. Implementa un método para mostrar la información del coche que acceda 
+a las propiedades públicas y no a la privada directamente. 
+¡Atención! Los siguientes ejercicios integran todos los 
+conceptos. 
+Para realizarlos deberán investigar un poco más. Por ejemplo, 
+el concepto de super() 
+Ejercicio 8: Integramos contenidos - Animales 
+1. Crea un pequeño sistema de gestión de Animales que incluya las clases 
+Animal, Mascota, y MascotaExotica.
